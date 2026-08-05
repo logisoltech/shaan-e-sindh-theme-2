@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f1f2f1;
+  --surface: #ffffff;
+  --surface-subtle: #fafbfa;
+  --foreground: #1c2420;
+  --muted: #8b918c;
+  --line: #ebedeb;
+  --accent: #1f9d55;
+  --accent-soft: #e8f6ee;
+  --danger: #e5484d;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-subtle: var(--surface-subtle);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-danger: var(--danger);
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-urdu: var(--font-nastaliq);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+::selection {
+  background: var(--accent);
+  color: #fff;
+}
+
+/* Slim scrollbars so the in-panel lists stay visually quiet */
+.scroll-slim {
+  scrollbar-width: thin;
+  scrollbar-color: #d7dad7 transparent;
+}
+
+.scroll-slim::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.scroll-slim::-webkit-scrollbar-thumb {
+  background: #d7dad7;
+  border-radius: 999px;
+}
+
+.scroll-slim::-webkit-scrollbar-track {
+  background: transparent;
+}
